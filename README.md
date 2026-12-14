@@ -4,7 +4,7 @@
 
 ### Computer Science student at MUNI FI
 
-I mostly write Python, and this year I'm learning Haskell, SQL and Assembly at university.
+I mostly write Python, and I'm interested in learning the wonders of computer science.
 
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
   <img src="https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white" alt="SQL">
